@@ -16,7 +16,6 @@ Currently, I'm focused on strengthening my fundamentals in **software engineerin
 * Primary languages: **Java & Python**
 * Strong interest in **Data Structures & Algorithms**
 * Enjoy building projects from idea → implementation → deployment
-* Currently learning more about **cloud, system design and production-ready applications**
 
 ---
 
@@ -64,17 +63,6 @@ Selected for JPMorganChase's Code for Good Hackathon and worked on a technology 
 
 `Git` `GitHub` `Postman` `Docker` `Vercel`
 
-## Learning & Practice
-
-I'm continuously building small projects and maintaining notes while improving my fundamentals.
-
-**Current areas:**
-
-* Generative AI & RAG
-* Agentic AI
-* Cloud & Deployment
-* System Design
-
 ---
 
 ## Coding
@@ -84,18 +72,6 @@ I'm continuously building small projects and maintaining notes while improving m
 * LeetCode rating: **1650+**
 * HackerRank: Python **5★**, Problem Solving **6★**
 * Regular practice with Java, Python and SQL
-
----
-
-## 2026–27 Goals
-
-* Build and deploy production-quality software projects
-* Strengthen **CS fundamentals and DSA**
-* Build practical **AI/Agentic AI applications**
-* Learn more about **system design and cloud**
-* Contribute to open-source projects
-* Create a strong developer portfolio
-* Keep learning in public 
 
 ---
 
